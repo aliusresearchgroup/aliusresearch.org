@@ -254,7 +254,6 @@
   }
 
   function init() {
-    restartAnimatedLogo();
     buildAnchorNav(anchorsForPage());
     wireSmoothScroll();
     wireActiveState();

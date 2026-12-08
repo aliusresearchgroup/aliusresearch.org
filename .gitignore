@@ -1,5 +1,6 @@
 docs-prev-*/
 site-src/static/*.prev-*/
+/archive/
 
 # Migration artifacts regenerated on build (keep only build-summary.txt and rewritten-page-sources.csv)
 migration/*.csv
