@@ -23,6 +23,11 @@
       body.wsite-page-events #wsite-content main.assc-proposal p { text-align: left !important; }
       #wsite-content .assc-proposal .proposal-context { color: var(--alius-muted); }
       .assc-proposal ul { padding-inline-start: 1.5em; line-height: var(--alius-prose-line); }
+      @media (max-width: 1180px) {
+        .assc-proposal [id] {
+          scroll-margin-top: calc(var(--alius-anchor-mobile-top) + 5rem + env(safe-area-inset-bottom, 0px));
+        }
+      }
       .proposal-anchor-label {
         display: block;
         min-inline-size: 0;
